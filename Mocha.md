@@ -1,6 +1,6 @@
 [Mocha](https://mochajs.org) is a framework used to structure tests.
 
-## It
+## it
 
 The `it` function declares a test in Mocha. It is basically just a name (describing what the expected result is) and a function with the actual test code, eg.:
 ```
@@ -9,7 +9,7 @@ it('should calculate the sum of 2 numbers', function() {
 });
 ```
 
-## Describe
+## describe
 Describe blocks group a set of tests. Describe blocks can be nested and add more context to a subset of tests. They have the same signature as `it`, eg:
 ```
 describe('The calculator', function() {
@@ -27,6 +27,7 @@ describe('The calculator', function() {
 });
 ```
 
+## before / beforeEach / afterEach / after
 Describe blocks also allow you to add set-up and teardown code for tests. Set-up can be done with either `before` (run once) or `beforeEach` (run before each tests). Subsequently teardown code can be added with the `after` and `afterEach` methods. Each setup/teardown block is executed on the describe level and on all sub-levels.
 
 Eg. the following code... 
