@@ -28,7 +28,7 @@ describe('The calculator', function() {
 ```
 
 ## before / beforeEach / afterEach / after
-Describe blocks also allow you to add set-up and teardown code for tests. Set-up can be done with either `before` (run once) or `beforeEach` (run before each tests). Subsequently teardown code can be added with the `after` and `afterEach` methods. Each setup/teardown block is executed on the describe level and on all sub-levels.
+Describe blocks also allow you to add setup and teardown code for tests. Setup can be done with either `before` (run once) or `beforeEach` (run before each tests). Subsequently teardown code can be added with the `after` and `afterEach` methods. Each setup/teardown block is executed on the describe level and on all sub-levels.
 
 Eg. the following code... 
 
