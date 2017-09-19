@@ -39,6 +39,6 @@ If a command times out, the test will fail. These timeouts are configurable and 
 * [`its(property)`](https://docs.cypress.io/api/commands/its.html) for reducing the chain to a property of the current subject
 * [`then(callbackFn)`](https://docs.cypress.io/api/commands/then.html) for executing custom code in a callback function
 
-Cypress also delivers a bunch of functions for traversing the DOM you may already know from jQuery which behave as you would expect: `find`, `closest`, `filter`, `not`, `children`, `parent`, `parents`, `first`, `next`, `prev`, `eq`, `siblings`, `each`,...
+Cypress also delivers a bunch of methods for traversing the DOM you may already know from jQuery: `find`, `closest`, `filter`, `not`, `children`, `parent`, `parents`, `first`, `next`, `prev`, `eq`, `siblings`, `each`,...
 
 The complete API is documented [here](https://docs.cypress.io/api/introduction/api.html).
