@@ -1,5 +1,3 @@
-# Mocha
-
 [Mocha](https://mochajs.org) is a framework used to structure tests.
 
 ## It
