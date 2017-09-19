@@ -28,7 +28,7 @@ If a command times out, the test will fail. These timeouts are configurable and 
 
 ## Common Cypress methods
 
-* [`visit(url)`](https://docs.cypress.io/api/commands/visit.html) for loading a web page
+* [`visit(url)`](https://docs.cypress.io/api/commands/visit.html) for loading and rendering a web page
 * [`get(<selector or @-alias>)`](https://docs.cypress.io/api/commands/get.html) for chaining an element by a jQuery selector
 * [`contains(text)`](https://docs.cypress.io/api/commands/contains.html) for chaining an element by the text it contains
 * [`should(<multiple variations>)`](https://docs.cypress.io/api/commands/should.html) for defining assertions (see also )
@@ -38,6 +38,9 @@ If a command times out, the test will fail. These timeouts are configurable and 
 * [`click()`](https://docs.cypress.io/api/commands/click.html) for clicking an element
 * [`its(property)`](https://docs.cypress.io/api/commands/its.html) for reducing the chain to a property of the current subject
 * [`as(name)`](https://docs.cypress.io/api/commands/as.html) for defining an @-alias of a chained element (or route) which can be re-used with `cy.get('@aliasname')`
+* [`request(<multiple variations>)`](https://docs.cypress.io/api/commands/request.html) for sending an HTTP request and inspecting the response (without loading the DOM in the browser)
+* [`server()`](https://docs.cypress.io/api/commands/server.html) and [`route(<multiple variations>)`](https://docs.cypress.io/api/commands/route.html) for monitoring and stubbing AJAX calls
+* [`exec(command)`](https://docs.cypress.io/api/commands/exec.html) for executing a terminal command
 * [`then(callbackFn)`](https://docs.cypress.io/api/commands/then.html) for executing custom code in a callback function
 
 Cypress also delivers a bunch of methods for traversing the DOM you may already know from jQuery: `find`, `closest`, `filter`, `not`, `children`, `parent`, `parents`, `first`, `next`, `prev`, `eq`, `siblings`, `each`,...
